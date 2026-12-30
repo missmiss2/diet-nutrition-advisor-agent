@@ -1,0 +1,35 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python, editors and OS files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime logs, indexes and local exports
+logs/
+*.log
+chroma_db/
+md5.text
+md5.text.bak
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+diet-records.csv
+
+# Local evaluation outputs
+eval/numeric_eval_result*.json
+eval/test_report*.md
+eval/UI_交互测试记录.md
+eval/主指标评测记录.md
+eval/result_base.json
+eval/result_rerank.json
