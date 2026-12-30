@@ -1,0 +1,113 @@
+:root {
+  --ink: #1c2b23;
+  --muted: #526359;
+  --line: #dce4da;
+  --forest: #193e33;
+  --wash: #eef3e9;
+  --paper: #f7f8f3;
+}
+
+.stApp, .stApp p, .stApp button, .stApp input, .stApp textarea {
+  font-family: Inter, "Microsoft YaHei UI", "PingFang SC", sans-serif;
+}
+
+.stMainBlockContainer {
+  max-width: 1220px;
+  padding-top: 4.65rem;
+}
+
+[data-testid="stHeader"] { background: var(--paper); }
+[data-testid="stSidebar"] { border-right: 1px solid var(--line); }
+[data-testid="stSidebarUserContent"] { padding-top: 2rem; }
+[data-testid="stSidebar"] hr { margin: 1rem 0; }
+
+.st-key-brandline p {
+  color: var(--forest);
+  font-weight: 650;
+  letter-spacing: 0.045em;
+}
+
+.st-key-welcome, .st-key-assistant_intro {
+  background: var(--forest);
+  border-radius: 24px;
+  padding: clamp(1.3rem, 2.5vw, 2rem);
+}
+
+.st-key-welcome { overflow: hidden; }
+.st-key-welcome h1, .st-key-welcome p, .st-key-assistant_intro h1, .st-key-assistant_intro p {
+  color: #f6f9f1;
+}
+.st-key-welcome h1, .st-key-assistant_intro h1 {
+  padding-top: 0;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.18;
+  letter-spacing: -0.04em;
+}
+.st-key-welcome p, .st-key-assistant_intro p {
+  max-width: 42ch;
+  margin: 0;
+  color: #d8e6d8;
+  line-height: 1.65;
+}
+.st-key-welcome [data-testid="stImage"] img {
+  display: block;
+  width: 100%;
+  height: clamp(215px, 31vw, 380px);
+  object-fit: cover;
+  object-position: 50% 48%;
+  border-radius: 15px;
+}
+.st-key-welcome [data-testid="stImage"] { margin-top: 0.6rem; }
+
+.st-key-auth {
+  padding: clamp(1.25rem, 2.5vw, 2.1rem);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: #fff;
+}
+.st-key-auth h2 { padding: 0; }
+.st-key-auth [data-testid="stForm"] { border: 0; padding: 0; }
+.st-key-auth [data-baseweb="tab-list"] { gap: 1rem; }
+
+[data-testid="stMetric"] {
+  border-radius: 15px;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 0.9rem 1.1rem;
+}
+[data-testid="stMetricValue"] { color: var(--forest); font-size: clamp(1.35rem, 3vw, 1.85rem); }
+[data-testid="stChatMessage"] {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) { background: var(--wash); }
+[data-testid="stChatInput"] { border-radius: 15px; }
+[data-testid="stExpander"] details { border-color: var(--line); border-radius: 12px; }
+[data-testid="stBaseButton-secondary"] {
+  border-color: var(--line);
+}
+.st-key-food_detail {
+  padding: 1.15rem;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+.st-key-food_detail h2, .st-key-assistant_intro h1 { margin: 0; }
+.st-key-food_macros [data-testid="stMetric"] { padding: 0.65rem 0.6rem; }
+.st-key-food_macros [data-testid="stMetricValue"] { font-size: 1.12rem; }
+.st-key-food_macros [data-testid="stMetricValue"] > div { white-space: normal; overflow-wrap: anywhere; }
+.st-key-pending_meal {
+  padding: 1rem;
+  border: 1px solid #dfccab;
+  background: #fbf6eb;
+  border-radius: 15px;
+}
+
+@media (max-width: 700px) {
+  .stMainBlockContainer { padding: 4.35rem 0.85rem 1.2rem; }
+  .st-key-welcome, .st-key-assistant_intro, .st-key-auth { border-radius: 16px; }
+  .st-key-welcome [data-testid="stImage"] img { height: 165px; }
+  .st-key-auth_layout [data-testid="stHorizontalBlock"] { gap: 1rem; }
+  [data-testid="stMetric"] { padding: 0.65rem 0.75rem; }
+}

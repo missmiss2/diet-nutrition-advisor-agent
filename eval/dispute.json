@@ -1,0 +1,202 @@
+[
+ {
+  "id": 101,
+  "category": "口径冲突",
+  "ask_name": "黄豆",
+  "db_name": "黄豆",
+  "gold_kcal": 413.0,
+  "gold_protein": 39.2,
+  "db_kcal": 390.0,
+  "db_protein": 35.0
+ },
+ {
+  "id": 102,
+  "category": "口径冲突",
+  "ask_name": "葱头(洋葱)",
+  "db_name": "洋葱",
+  "gold_kcal": 111.0,
+  "gold_protein": 4.4,
+  "db_kcal": 40.0,
+  "db_protein": 1.1
+ },
+ {
+  "id": 103,
+  "category": "口径冲突",
+  "ask_name": "菠菜",
+  "db_name": "菠菜",
+  "gold_kcal": 18.0,
+  "gold_protein": 2.0,
+  "db_kcal": 28.0,
+  "db_protein": 2.6
+ },
+ {
+  "id": 104,
+  "category": "口径冲突",
+  "ask_name": "芹菜(茎)",
+  "db_name": "芹菜",
+  "gold_kcal": 20.0,
+  "gold_protein": 2.2,
+  "db_kcal": 16.0,
+  "db_protein": 0.8
+ },
+ {
+  "id": 105,
+  "category": "口径冲突",
+  "ask_name": "黄瓜",
+  "db_name": "黄瓜",
+  "gold_kcal": 13.0,
+  "gold_protein": 0.8,
+  "db_kcal": 16.0,
+  "db_protein": 0.8
+ },
+ {
+  "id": 106,
+  "category": "口径冲突",
+  "ask_name": "西红柿",
+  "db_name": "西红柿",
+  "gold_kcal": 13.0,
+  "gold_protein": 0.6,
+  "db_kcal": 20.0,
+  "db_protein": 0.9
+ },
+ {
+  "id": 107,
+  "category": "口径冲突",
+  "ask_name": "茄子",
+  "db_name": "茄子",
+  "gold_kcal": 22.0,
+  "gold_protein": 2.3,
+  "db_kcal": 23.0,
+  "db_protein": 1.1
+ },
+ {
+  "id": 108,
+  "category": "口径冲突",
+  "ask_name": "冬瓜",
+  "db_name": "冬瓜",
+  "gold_kcal": 10.0,
+  "gold_protein": 0.4,
+  "db_kcal": 12.0,
+  "db_protein": 0.4
+ },
+ {
+  "id": 109,
+  "category": "口径冲突",
+  "ask_name": "南瓜",
+  "db_name": "南瓜",
+  "gold_kcal": 15.0,
+  "gold_protein": 0.8,
+  "db_kcal": 23.0,
+  "db_protein": 0.7
+ },
+ {
+  "id": 110,
+  "category": "口径冲突",
+  "ask_name": "西瓜",
+  "db_name": "西瓜",
+  "gold_kcal": 21.0,
+  "gold_protein": 1.2,
+  "db_kcal": 30.0,
+  "db_protein": 0.6
+ },
+ {
+  "id": 111,
+  "category": "口径冲突",
+  "ask_name": "黑木耳",
+  "db_name": "木耳(干)",
+  "gold_kcal": 304.0,
+  "gold_protein": 10.6,
+  "db_kcal": 265.0,
+  "db_protein": 12.1
+ },
+ {
+  "id": 112,
+  "category": "口径冲突",
+  "ask_name": "苹果",
+  "db_name": "苹果",
+  "gold_kcal": 60.0,
+  "gold_protein": 0.2,
+  "db_kcal": 52.0,
+  "db_protein": 0.3
+ },
+ {
+  "id": 113,
+  "category": "口径冲突",
+  "ask_name": "桃",
+  "db_name": "桃子",
+  "gold_kcal": 32.0,
+  "gold_protein": 0.8,
+  "db_kcal": 39.0,
+  "db_protein": 0.9
+ },
+ {
+  "id": 114,
+  "category": "口径冲突",
+  "ask_name": "葡萄",
+  "db_name": "葡萄",
+  "gold_kcal": 41.0,
+  "gold_protein": 0.2,
+  "db_kcal": 69.0,
+  "db_protein": 0.7
+ },
+ {
+  "id": 115,
+  "category": "口径冲突",
+  "ask_name": "樱桃",
+  "db_name": "樱桃",
+  "gold_kcal": 40.0,
+  "gold_protein": 1.2,
+  "db_kcal": 46.0,
+  "db_protein": 1.1
+ },
+ {
+  "id": 116,
+  "category": "口径冲突",
+  "ask_name": "猪肉",
+  "db_name": "猪肉(肥瘦)",
+  "gold_kcal": 335.0,
+  "gold_protein": 16.9,
+  "db_kcal": 395.0,
+  "db_protein": 13.2
+ },
+ {
+  "id": 117,
+  "category": "口径冲突",
+  "ask_name": "鸭肉",
+  "db_name": "鸭肉",
+  "gold_kcal": 134.0,
+  "gold_protein": 16.5,
+  "db_kcal": 240.0,
+  "db_protein": 15.5
+ },
+ {
+  "id": 118,
+  "category": "口径冲突",
+  "ask_name": "鸡蛋(全蛋)",
+  "db_name": "鸡蛋",
+  "gold_kcal": 164.0,
+  "gold_protein": 14.8,
+  "db_kcal": 143.0,
+  "db_protein": 12.6
+ },
+ {
+  "id": 119,
+  "category": "口径冲突",
+  "ask_name": "带鱼",
+  "db_name": "带鱼",
+  "gold_kcal": 100.0,
+  "gold_protein": 15.9,
+  "db_kcal": 127.0,
+  "db_protein": 17.7
+ },
+ {
+  "id": 120,
+  "category": "口径冲突",
+  "ask_name": "蛤蜊",
+  "db_name": "蛤蜊",
+  "gold_kcal": 77.0,
+  "gold_protein": 10.8,
+  "db_kcal": 62.0,
+  "db_protein": 10.0
+ }
+]

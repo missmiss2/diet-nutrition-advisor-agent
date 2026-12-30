@@ -1,0 +1,6 @@
+main_prompt_path: prompts/main_prompt.txt
+rag_summarize_prompt_path: prompts/rag_summarize.txt
+report_prompt_path: prompts/report_prompt.txt
+weight_loss_prompt_path: prompts/weight_loss_prompt.txt
+muscle_gain_prompt_path: prompts/muscle_gain_prompt.txt
+nutrition_edu_prompt_path: prompts/nutrition_edu_prompt.txt

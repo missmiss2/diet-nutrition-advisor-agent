@@ -1,0 +1,338 @@
+[
+ {
+  "id": 1,
+  "category": "蔬菜",
+  "ask_name": "四季豆",
+  "db_name": "四季豆",
+  "gold_kcal": 31.0,
+  "gold_protein": 1.9
+ },
+ {
+  "id": 2,
+  "category": "蔬菜",
+  "ask_name": "黄豆芽",
+  "db_name": "黄豆芽",
+  "gold_kcal": 92.0,
+  "gold_protein": 11.5
+ },
+ {
+  "id": 3,
+  "category": "蔬菜",
+  "ask_name": "绿豆芽",
+  "db_name": "绿豆芽",
+  "gold_kcal": 30.0,
+  "gold_protein": 3.2
+ },
+ {
+  "id": 4,
+  "category": "蔬菜",
+  "ask_name": "白萝卜",
+  "db_name": "白萝卜",
+  "gold_kcal": 26.0,
+  "gold_protein": 0.6
+ },
+ {
+  "id": 5,
+  "category": "蔬菜",
+  "ask_name": "红萝卜",
+  "db_name": "红萝卜",
+  "gold_kcal": 32.0,
+  "gold_protein": 2.0
+ },
+ {
+  "id": 6,
+  "category": "蔬菜",
+  "ask_name": "藕",
+  "db_name": "藕",
+  "gold_kcal": 29.0,
+  "gold_protein": 1.0
+ },
+ {
+  "id": 7,
+  "category": "蔬菜",
+  "ask_name": "荸荠",
+  "db_name": "荸荠",
+  "gold_kcal": 91.0,
+  "gold_protein": 1.5
+ },
+ {
+  "id": 8,
+  "category": "蔬菜",
+  "ask_name": "大葱",
+  "db_name": "大葱",
+  "gold_kcal": 31.0,
+  "gold_protein": 1.0
+ },
+ {
+  "id": 9,
+  "category": "蔬菜",
+  "ask_name": "小葱",
+  "db_name": "小葱",
+  "gold_kcal": 28.0,
+  "gold_protein": 1.4
+ },
+ {
+  "id": 10,
+  "category": "蔬菜",
+  "ask_name": "小白菜",
+  "db_name": "小白菜",
+  "gold_kcal": 13.0,
+  "gold_protein": 1.1
+ },
+ {
+  "id": 11,
+  "category": "蔬菜",
+  "ask_name": "洋白菜(卷心菜)",
+  "db_name": "洋白菜",
+  "gold_kcal": 24.0,
+  "gold_protein": 1.3
+ },
+ {
+  "id": 12,
+  "category": "蔬菜",
+  "ask_name": "韭菜",
+  "db_name": "韭菜",
+  "gold_kcal": 30.0,
+  "gold_protein": 2.4
+ },
+ {
+  "id": 13,
+  "category": "水果",
+  "ask_name": "甜瓜",
+  "db_name": "甜瓜",
+  "gold_kcal": 18.0,
+  "gold_protein": 0.3
+ },
+ {
+  "id": 14,
+  "category": "水果",
+  "ask_name": "柿",
+  "db_name": "柿",
+  "gold_kcal": 48.0,
+  "gold_protein": 0.7
+ },
+ {
+  "id": 15,
+  "category": "水果",
+  "ask_name": "枣(鲜)",
+  "db_name": "枣(鲜)",
+  "gold_kcal": 103.0,
+  "gold_protein": 1.2
+ },
+ {
+  "id": 16,
+  "category": "水果",
+  "ask_name": "杏",
+  "db_name": "杏",
+  "gold_kcal": 44.0,
+  "gold_protein": 0.9
+ },
+ {
+  "id": 17,
+  "category": "水果",
+  "ask_name": "栗子",
+  "db_name": "栗子",
+  "gold_kcal": 209.0,
+  "gold_protein": 4.8
+ },
+ {
+  "id": 18,
+  "category": "水果",
+  "ask_name": "香蕉",
+  "db_name": "香蕉",
+  "gold_kcal": 90.0,
+  "gold_protein": 1.2
+ },
+ {
+  "id": 19,
+  "category": "水果",
+  "ask_name": "梨",
+  "db_name": "梨",
+  "gold_kcal": 49.0,
+  "gold_protein": 0.1
+ },
+ {
+  "id": 20,
+  "category": "主食豆类",
+  "ask_name": "大米",
+  "db_name": "大米(生)",
+  "gold_kcal": 351.0,
+  "gold_protein": 7.5
+ },
+ {
+  "id": 21,
+  "category": "主食豆类",
+  "ask_name": "小米",
+  "db_name": "小米",
+  "gold_kcal": 362.0,
+  "gold_protein": 9.7
+ },
+ {
+  "id": 22,
+  "category": "主食豆类",
+  "ask_name": "高粱米",
+  "db_name": "高粱米",
+  "gold_kcal": 385.0,
+  "gold_protein": 8.2
+ },
+ {
+  "id": 23,
+  "category": "主食豆类",
+  "ask_name": "大麦仁",
+  "db_name": "大麦仁",
+  "gold_kcal": 326.0,
+  "gold_protein": 10.5
+ },
+ {
+  "id": 24,
+  "category": "主食豆类",
+  "ask_name": "面粉(标准粉)",
+  "db_name": "面粉(标准粉)",
+  "gold_kcal": 339.0,
+  "gold_protein": 12.0
+ },
+ {
+  "id": 25,
+  "category": "主食豆类",
+  "ask_name": "黑豆",
+  "db_name": "黑豆",
+  "gold_kcal": 384.0,
+  "gold_protein": 49.8
+ },
+ {
+  "id": 26,
+  "category": "主食豆类",
+  "ask_name": "赤小豆",
+  "db_name": "赤小豆",
+  "gold_kcal": 318.0,
+  "gold_protein": 20.7
+ },
+ {
+  "id": 27,
+  "category": "主食豆类",
+  "ask_name": "北豆腐",
+  "db_name": "北豆腐",
+  "gold_kcal": 72.0,
+  "gold_protein": 9.2
+ },
+ {
+  "id": 28,
+  "category": "主食豆类",
+  "ask_name": "豆腐乳",
+  "db_name": "豆腐乳",
+  "gold_kcal": 30.0,
+  "gold_protein": 14.6
+ },
+ {
+  "id": 29,
+  "category": "主食豆类",
+  "ask_name": "芋头",
+  "db_name": "芋头",
+  "gold_kcal": 74.0,
+  "gold_protein": 2.2
+ },
+ {
+  "id": 30,
+  "category": "主食豆类",
+  "ask_name": "绿豆",
+  "db_name": "绿豆",
+  "gold_kcal": 332.0,
+  "gold_protein": 22.1
+ },
+ {
+  "id": 31,
+  "category": "肉蛋水产乳",
+  "ask_name": "猪肝",
+  "db_name": "猪肝",
+  "gold_kcal": 128.0,
+  "gold_protein": 20.1
+ },
+ {
+  "id": 32,
+  "category": "肉蛋水产乳",
+  "ask_name": "牛肝",
+  "db_name": "牛肝",
+  "gold_kcal": 135.0,
+  "gold_protein": 18.9
+ },
+ {
+  "id": 33,
+  "category": "肉蛋水产乳",
+  "ask_name": "羊肝",
+  "db_name": "羊肝",
+  "gold_kcal": 155.0,
+  "gold_protein": 18.5
+ },
+ {
+  "id": 34,
+  "category": "肉蛋水产乳",
+  "ask_name": "鲫鱼",
+  "db_name": "鲫鱼",
+  "gold_kcal": 62.0,
+  "gold_protein": 13.0
+ },
+ {
+  "id": 35,
+  "category": "肉蛋水产乳",
+  "ask_name": "鲤鱼",
+  "db_name": "鲤鱼",
+  "gold_kcal": 88.0,
+  "gold_protein": 18.1
+ },
+ {
+  "id": 36,
+  "category": "肉蛋水产乳",
+  "ask_name": "鳝鱼",
+  "db_name": "鳝鱼",
+  "gold_kcal": 76.0,
+  "gold_protein": 17.9
+ },
+ {
+  "id": 37,
+  "category": "肉蛋水产乳",
+  "ask_name": "黄花鱼",
+  "db_name": "黄花鱼",
+  "gold_kcal": 76.0,
+  "gold_protein": 17.2
+ },
+ {
+  "id": 38,
+  "category": "肉蛋水产乳",
+  "ask_name": "青虾",
+  "db_name": "青虾",
+  "gold_kcal": 78.0,
+  "gold_protein": 16.4
+ },
+ {
+  "id": 39,
+  "category": "肉蛋水产乳",
+  "ask_name": "明虾",
+  "db_name": "明虾",
+  "gold_kcal": 90.0,
+  "gold_protein": 20.6
+ },
+ {
+  "id": 40,
+  "category": "肉蛋水产乳",
+  "ask_name": "田螺",
+  "db_name": "田螺",
+  "gold_kcal": 69.0,
+  "gold_protein": 10.7
+ },
+ {
+  "id": 41,
+  "category": "肉蛋水产乳",
+  "ask_name": "羊奶",
+  "db_name": "羊奶",
+  "gold_kcal": 71.0,
+  "gold_protein": 3.8
+ },
+ {
+  "id": 42,
+  "category": "肉蛋水产乳",
+  "ask_name": "芝麻酱",
+  "db_name": "芝麻酱",
+  "gold_kcal": 616.0,
+  "gold_protein": 20.0
+ }
+]
